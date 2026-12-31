@@ -12,6 +12,6 @@ Juego de estrategia vikinga para el navegador. Levanta tu aldea, gánate a un di
 
 Al crear la partida eliges cuántos rivales maneja el juego, hasta 60, y el mar crece con ellos. En un clan caben 15, y los clanes pueden aliarse o hacerse la guerra.
 
-Cada jugador tiene sus propias aldeas campesinas, aunque viváis en la misma isla. Y nadie queda eliminado: quien pierde su última aldea sigue en una isla nueva.
+Cada jugador tiene sus propias aldeas campesinas, aunque viváis en la misma isla. Puedes pedirles recursos sin perder su lealtad, o el triple si te la juegas. Y nadie queda eliminado: quien pierde su última aldea sigue en una isla nueva.
 
 No hay que instalar nada. La partida se guarda en el navegador de cada uno, y desde los ajustes se puede guardar una copia en un archivo.
