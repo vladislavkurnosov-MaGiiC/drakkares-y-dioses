@@ -7,7 +7,11 @@ Juego de estrategia vikinga para el navegador. Levanta tu aldea, gánate a un di
 ## Jugar con amigos
 
 1. Uno pulsa «Jugar cooperativo», luego «Partida nueva», y crea la partida.
-2. Los demás pulsan «Jugar cooperativo» y la ven en «Partidas activas». También pueden entrar con el enlace o con el código.
-3. Si no hay nadie jugando, el mundo se queda en pausa.
+2. Los demás pulsan «Jugar cooperativo» y la ven en «Partidas disponibles», esté activa o en pausa. También pueden entrar con el enlace o con el código.
+3. Si no hay nadie jugando, el mundo se queda en pausa, y cualquiera puede entrar y seguirlo. Para que no entren desconocidos, ponle una contraseña.
+
+Al crear la partida eliges cuántos rivales maneja el juego, hasta 60, y el mar crece con ellos. En un clan caben 15, y los clanes pueden aliarse o hacerse la guerra.
+
+Cada jugador tiene sus propias aldeas campesinas, aunque viváis en la misma isla. Y nadie queda eliminado: quien pierde su última aldea sigue en una isla nueva.
 
 No hay que instalar nada. La partida se guarda en el navegador de cada uno, y desde los ajustes se puede guardar una copia en un archivo.
