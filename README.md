@@ -21,7 +21,7 @@ Tus jefes pelean con las tropas: suman ataque, cargan botín y defienden la alde
 
 Los informes de batalla se pueden ver en 3D, ganes o pierdas: contra una aldea campesina, contra los bandidos, en el mar, en la ciudad y en los encargos de pelea, con la aldea, las tropas y las bajas de verdad.
 
-Cuando sale una versión nueva, la página se pone al día sola: en la portada se recarga y, si estás jugando, te avisa con un botón.
+Cuando sale una versión nueva, el juego se refresca solo, también mientras juegas: avisa diez segundos antes, guarda y vuelves a la misma partida y a la misma ventana.
 
 Los dibujos de los edificios, las maravillas y los enemigos son de Vladislav.
 
