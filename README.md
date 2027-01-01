@@ -4,13 +4,16 @@ Juego de estrategia vikinga para el navegador. Levanta tu aldea, gánate a un di
 
 **Jugar:** https://vladislavkurnosov-magiic.github.io/drakkares-y-dioses/
 
-## Jugar con amigos
+## Jugar online
 
-1. Uno pulsa «Jugar cooperativo», luego «Partida nueva», y crea la partida.
-2. Los demás pulsan «Jugar cooperativo» y la ven en «Partidas disponibles», esté activa o en pausa. También pueden entrar con el enlace o con el código.
-3. Si no hay nadie jugando, el mundo se queda en pausa, y cualquiera puede entrar y seguirlo. Para que no entren desconocidos, ponle una contraseña.
+1. Uno pulsa «Jugar online», luego «Partida nueva», y crea la partida.
+2. Los demás pulsan «Jugar online» y la ven en «Partidas disponibles», esté activa o en pausa. También pueden entrar con el enlace o con el código.
+3. Cada persona empieza sin clan. Para ir juntos, abrid «Clan»: se puede invitar a alguien, pedir entrar en el clan de otro o fundar uno. Hasta entonces sois rivales.
+4. Si no hay nadie jugando, el mundo se queda en pausa, y cualquiera puede entrar y seguirlo. Para que no entren desconocidos, ponle una contraseña.
 
-Al crear la partida eliges cuántos rivales maneja el juego, hasta 60, y el mar crece con ellos. En un clan caben 15, y los clanes pueden aliarse o hacerse la guerra.
+Al crear la partida eliges la velocidad, la dificultad y cuántos rivales maneja el juego, hasta 60, y el mar crece con ellos. La velocidad y la dificultad también se cambian con la partida empezada, tocando la hora. Si al crearla pusiste una clave para eso, solo podrá hacerlo quien la sepa.
+
+En un clan caben 15, y los clanes pueden aliarse o hacerse la guerra.
 
 Cada jugador tiene sus propias aldeas campesinas, aunque viváis en la misma isla. Puedes pedirles recursos sin perder su lealtad, o el triple si te la juegas. Y nadie queda eliminado: quien pierde su última aldea sigue en una isla nueva.
 
