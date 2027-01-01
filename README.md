@@ -14,6 +14,8 @@ Al crear la partida eliges cuántos rivales maneja el juego, hasta 60, y el mar 
 
 Cada jugador tiene sus propias aldeas campesinas, aunque viváis en la misma isla. Puedes pedirles recursos sin perder su lealtad, o el triple si te la juegas. Y nadie queda eliminado: quien pierde su última aldea sigue en una isla nueva.
 
+Tus jefes pelean con las tropas: suman ataque, cargan botín y defienden la aldea en la que estén. Si pierdes la batalla mueren, y reviven al cabo de una hora.
+
 Los informes de batalla se pueden ver en 3D, ganes o pierdas: contra una aldea campesina, contra los bandidos, en el mar, en la ciudad y en los encargos de pelea, con la aldea, las tropas y las bajas de verdad.
 
 Cuando sale una versión nueva, la página se pone al día sola: en la portada se recarga y, si estás jugando, te avisa con un botón.
