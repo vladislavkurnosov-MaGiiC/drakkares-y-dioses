@@ -13,7 +13,7 @@ Juego de estrategia vikinga para el navegador. Levanta tu aldea, gánate a un di
 
 Al crear la partida eliges la velocidad, la dificultad y cuántos rivales maneja el juego, hasta 60, y el mar crece con ellos. La velocidad y la dificultad también se cambian con la partida empezada, tocando la hora. Si al crearla pusiste una clave para eso, solo podrá hacerlo quien la sepa.
 
-En un clan caben 15, y los clanes pueden aliarse o hacerse la guerra.
+En un clan caben 15, y los clanes pueden aliarse o hacerse la guerra. En el mar y en los mapas, el color dice qué es cada uno para ti: azul tú, verde tu clan y tus aliados, rojo quien está en guerra con tu clan y amarillo los demás.
 
 Cada jugador tiene sus propias aldeas campesinas, aunque viváis en la misma isla. Puedes pedirles recursos sin perder su lealtad, o el triple si te la juegas. Y nadie queda eliminado: quien pierde su última aldea sigue en una isla nueva.
 
