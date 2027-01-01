@@ -16,4 +16,8 @@ Cada jugador tiene sus propias aldeas campesinas, aunque viváis en la misma isl
 
 Los informes de batalla se pueden ver en 3D, ganes o pierdas: contra una aldea campesina, contra los bandidos, en el mar, en la ciudad y en los encargos de pelea, con la aldea, las tropas y las bajas de verdad.
 
+Cuando sale una versión nueva, la página se pone al día sola: en la portada se recarga y, si estás jugando, te avisa con un botón.
+
+Los dibujos de los edificios, las maravillas y los enemigos son de Vladislav.
+
 No hay que instalar nada. La partida se guarda en el navegador de cada uno, y desde los ajustes se puede guardar una copia en un archivo.
